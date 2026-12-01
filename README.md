@@ -1,6 +1,8 @@
 ﻿# CP3 - Finalizacao Sistema de Orcamento Fotovoltaico (Sprint 3 - Product Backlog Final)
 Continuacao dos Checkpoints 1 e 2 - Disciplina: Solucoes em Energias Renovaveis e Sustentaveis (Prof. Alvaro Goncalves)
 
+> **Aviso Academico / Non-Affiliation Disclaimer:** Prototipo educacional independente desenvolvido no ambito academico da FIAP utilizando exclusivamente datasets publicos (CRESESB/INPE e especificacoes comerciais publicas). Nao possui afiliacao, endosso ou vinculo oficial com fabricantes ou fornecedores de equipamentos solares citados nos catalogos de estudo.
+
 ## INTEGRANTES (Equipe Lumos - FIAP)
 
 - **Pietro Lorande** | RM 569125

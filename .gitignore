@@ -1,5 +1,18 @@
 __pycache__/
 *.pyc
+.venv/
+venv/
+.env
+.env.*
+*.log
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
+*.mp4
+*.wav
 *.prproj
 *.prin
 Adobe Premiere Pro*/
